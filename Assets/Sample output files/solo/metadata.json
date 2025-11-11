@@ -1,0 +1,19 @@
+{
+  "unityVersion": "6000.0.23f1",
+  "perceptionVersion": "1.0.0-preview.1",
+  "renderPipeline": "HDRP",
+  "simulationStartTime": "11-11-2025 22:51:05",
+  "totalFrames": 199,
+  "totalSequences": 1,
+  "sensors": [
+    "camera"
+  ],
+  "metricCollectors": [],
+  "simulationEndTime": "11-11-2025 22:51:15",
+  "annotators": [
+    {
+      "name": "bounding box 3D",
+      "type": "type.unity.com/unity.solo.BoundingBox3DAnnotation"
+    }
+  ]
+}
